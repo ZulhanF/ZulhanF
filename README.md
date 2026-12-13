@@ -137,12 +137,12 @@ An open-source Indonesian catalog of legitimate developer promotions, free tiers
 **Stack:** `SvelteKit` · `Cloudflare Pages` · `Static Site Generation`<br />
 [Repository ↗](https://github.com/ZulhanF/bansos) · [Live site ↗](https://bansos.dev)
 
-### 02 / [KantinKita](https://kantin-app-danish.vercel.app)
+### 02 / [Greenhouse Merah Putih](https://gmp.hackbitstudio.com/)
 
-A mobile-first canteen point-of-sale system with menu management, checkout, transaction history, and daily sales insights—designed for cashiers on phones and tablets as well as desktop dashboards.
+An ESP32 smart greenhouse IoT platform that streams DHT22 climate and 12-bit capacitive soil moisture readings over WebSockets every 2 seconds, with hysteresis-controlled roof ventilation, automated irrigation, and a real-time 3D digital twin.
 
-**Stack:** `Next.js` · `Prisma` · `Neon PostgreSQL`<br />
-[Repository ↗](https://github.com/ZulhanF/Kantin-App-Danish) · [Live demo ↗](https://kantin-app-danish.vercel.app)
+**Stack:** `ESP32` · `React Three Fiber` · `WebSockets`<br />
+[Live site ↗](https://gmp.hackbitstudio.com/) · [3D Dashboard ↗](https://gmp.hackbitstudio.com/dashboard/)
 
 ### 03 / [AEGIS](https://aegis-frontend-lake.vercel.app)
 
